@@ -1,0 +1,6 @@
+{
+  "name": "مكتبتنا المتنقلة",
+  "description": "مكتبتنا المتنقلة لعرض الكتب والروايات وإضافة الأغلفة والملخصات والمراجعات الخاصة بكل كتاب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
